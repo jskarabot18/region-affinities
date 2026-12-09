@@ -36,13 +36,6 @@ export default function Footer() {
           </a>
           <span className="text-ink-subtle">·</span>
           <a
-            href="/LICENSE"
-            className="hover:text-wine transition-colors"
-          >
-            License · CC BY-NC 4.0
-          </a>
-          <span className="text-ink-subtle">·</span>
-          <a
             href="/"
             className="hover:text-wine transition-colors"
           >
@@ -58,7 +51,7 @@ export default function Footer() {
         </div>
 
         <p className="text-center text-xs font-sans text-ink-subtle mt-3">
-          © Jure Skarabot · MMXXVI
+          © Jure Skarabot · MMXXVI · All rights reserved
         </p>
       </div>
     </footer>
