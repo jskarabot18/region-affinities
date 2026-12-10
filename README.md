@@ -213,7 +213,7 @@ region-affinities/
 
 ## License
 
-Code: [MIT](https://github.com/jskarabot18/region-affinities/blob/main/LICENSE) Study & narrative content: [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/)
+All rights reserved.
 
 ---
 
