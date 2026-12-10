@@ -3,14 +3,13 @@
 //
 // Mirrors the canonical family footer:
 //   centred wine-red italic motto with leaf-shaped typographic ornaments
-//   row of links (GitHub · License · CC BY-NC 4.0 · Vinotheca · Correspondence)
+//   row of links (GitHub · Vinotheca · Correspondence)
 //   bottom: © Jure Skarabot · MMXXVI
 //
 // Ornament: ❧ (U+2767, "Rotated Floral Heart Bullet") — a true text glyph
 // rather than an emoji, so it inherits the wine-red colour and italic styling
 // of its surrounding text and renders consistently across all platforms.
 //
-// "License · CC BY-NC 4.0" is a single link to the LICENSE file in the repo
 // (matching the pattern used by Vinotheca, the Atlases, and TasteRank).
 // ---------------------------------------------------------------------------
 
