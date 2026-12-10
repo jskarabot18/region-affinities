@@ -9,8 +9,6 @@
 // Ornament: ❧ (U+2767, "Rotated Floral Heart Bullet") — a true text glyph
 // rather than an emoji, so it inherits the wine-red colour and italic styling
 // of its surrounding text and renders consistently across all platforms.
-//
-// (matching the pattern used by Vinotheca, the Atlases, and TasteRank).
 // ---------------------------------------------------------------------------
 
 export default function Footer() {
